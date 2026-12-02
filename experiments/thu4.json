@@ -1,0 +1,10 @@
+{
+  "note": "Giữ 200 ảnh mô phỏng như thu1 nhưng chỉ lấy ảnh có ít nhất một xe (min_car 1) vì tập thật chủ yếu là car còn gần nửa ảnh synth không có xe.",
+  "real": 1,
+  "synth": {"count": 200, "min_car": 1},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
